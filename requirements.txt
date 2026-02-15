@@ -1,0 +1,9 @@
+google-genai
+arize-phoenix
+openinference-instrumentation-google-genai
+langgraph
+langchain-google-genai
+openinference-instrumentation-langchain
+deepeval
+pytest
+python-dotenv
